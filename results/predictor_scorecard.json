@@ -1,0 +1,22 @@
+[
+  {
+    "backbone": "laion",
+    "observed": "vision",
+    "embed_effrank_pred": "vision",
+    "embed_correct": true,
+    "weight_effrank_pred": "vision",
+    "weight_correct": true,
+    "paramcount_pred": "text",
+    "param_correct": false
+  },
+  {
+    "backbone": "openai",
+    "observed": "vision",
+    "embed_effrank_pred": "vision",
+    "embed_correct": true,
+    "weight_effrank_pred": "vision",
+    "weight_correct": true,
+    "paramcount_pred": "text",
+    "param_correct": false
+  }
+]
