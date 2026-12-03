@@ -3,7 +3,7 @@
 The following project examines and aims to predict how both modalities (vision, text) in CLIP (OpenCLIP
 ViT-B32) perform under compression of various kinds. Alignment is traced as the modalities' encoders are 
 compressed; we assess which modality collapses first and whether this can be predicted from the geometry
-of the uncompressed encoders'.
+of the uncompressed encoders.
 
 ### Repository
 - `CLIP_Compression.ipynb`: experiment notebook ("Run All" on a GPU)
