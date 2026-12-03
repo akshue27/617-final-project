@@ -10,7 +10,6 @@ of the uncompressed encoders'.
 - `report.pdf`: final write-up
 - `figures/`: all generated figures (spectra, sweeps, weight flatness, simulation)
 - `results/`: all numerical results (JSON) and saved spectra
-- `refs.bib`: references
 
 Embeddings are not included in the GitHub due to exceeding the file size limit. 
 
